@@ -3595,52 +3595,55 @@
             </div>
           </div>
 
-          <div class="form-section-title" style="margin-top: 16px;">
-            <i class="ri-add-circle-line" style="color: #10b981;"></i> Data Gaji (Kolom C - J)
+          <div class="form-section-title" style="margin-top: 16px; display: flex; justify-content: space-between; align-items: center;">
+            <span><i class="ri-add-circle-line" style="color: #10b981;"></i> Data Gaji (Kolom C - J)</span>
+            <span style="font-size: 11px; font-weight: 600; color: var(--text-muted); text-transform: none;">
+              Tekan <kbd class="kbd-badge">ENTER</kbd> untuk pindah ke input berikutnya
+            </span>
           </div>
 
           <div class="form-grid-3">
             <div class="form-group">
-              <label class="form-label" for="gbInputPokok">C. Gaji Pokok (Rp) <span
+              <label class="form-label" for="gbInputPokok">C. Gaji Pokok (Rp.) <span
                   style="color:var(--danger)">*</span></label>
-              <input type="number" id="gbInputPokok" class="form-control" min="0" step="1000" value="0" required
-                oninput="recalcGajiBulananTotal()">
+              <input type="text" inputmode="numeric" id="gbInputPokok" class="form-control rupiah-input" value="Rp. 0"
+                required onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
             <div class="form-group">
-              <label class="form-label" for="gbInputTunjProyek">D. Tunj. Proyek (Rp)</label>
-              <input type="number" id="gbInputTunjProyek" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputTunjProyek">D. Tunj. Proyek (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputTunjProyek" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
             <div class="form-group">
-              <label class="form-label" for="gbInputTunjTransport">E. Tunj. Transport (Rp)</label>
-              <input type="number" id="gbInputTunjTransport" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputTunjTransport">E. Tunj. Transport (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputTunjTransport" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
           </div>
 
           <div class="form-grid-3">
             <div class="form-group">
-              <label class="form-label" for="gbInputTunjPensiun">F. Tunj. Pensiun (Rp)</label>
-              <input type="number" id="gbInputTunjPensiun" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputTunjPensiun">F. Tunj. Pensiun (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputTunjPensiun" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
             <div class="form-group">
-              <label class="form-label" for="gbInputUangMakan">G. Uang Makan (Rp)</label>
-              <input type="number" id="gbInputUangMakan" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputUangMakan">G. Uang Makan (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputUangMakan" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
             <div class="form-group">
-              <label class="form-label" for="gbInputLembur">H. Lembur PerJam (Rp)</label>
-              <input type="number" id="gbInputLembur" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputLembur">H. Lembur PerJam (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputLembur" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
           </div>
 
           <div class="form-grid-2">
             <div class="form-group">
-              <label class="form-label" for="gbInputInsentiveProyek">I. Insentive Proyek (Rp)</label>
-              <input type="number" id="gbInputInsentiveProyek" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputInsentiveProyek">I. Insentive Proyek (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputInsentiveProyek" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
             <div class="form-group">
               <label class="form-label" for="gbInputTotalKotor">J. Total Gaji Kotor (Otomatis)</label>
@@ -3655,37 +3658,37 @@
 
           <div class="form-grid-3">
             <div class="form-group">
-              <label class="form-label" for="gbInputPotKoperasi">K. Koperasi (Rp)</label>
-              <input type="number" id="gbInputPotKoperasi" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputPotKoperasi">K. Koperasi (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputPotKoperasi" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
             <div class="form-group">
-              <label class="form-label" for="gbInputPotSumbangan">L. Sumbangan (Rp)</label>
-              <input type="number" id="gbInputPotSumbangan" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputPotSumbangan">L. Sumbangan (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputPotSumbangan" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
             <div class="form-group">
-              <label class="form-label" for="gbInputPotBpjsTk">M. BPJS Tenaga Kerja (Rp)</label>
-              <input type="number" id="gbInputPotBpjsTk" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputPotBpjsTk">M. BPJS Tenaga Kerja (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputPotBpjsTk" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
           </div>
 
           <div class="form-grid-3">
             <div class="form-group">
-              <label class="form-label" for="gbInputPotBpjsKes">N. BPJS Kesehatan (Rp)</label>
-              <input type="number" id="gbInputPotBpjsKes" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputPotBpjsKes">N. BPJS Kesehatan (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputPotBpjsKes" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
             <div class="form-group">
-              <label class="form-label" for="gbInputPotBon">O. Bon Pinjam (Rp)</label>
-              <input type="number" id="gbInputPotBon" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputPotBon">O. Bon Pinjam (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputPotBon" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
             <div class="form-group">
-              <label class="form-label" for="gbInputPotLainnya">P. Potongan Lainnya (Rp)</label>
-              <input type="number" id="gbInputPotLainnya" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiBulananTotal()">
+              <label class="form-label" for="gbInputPotLainnya">P. Potongan Lainnya (Rp.)</label>
+              <input type="text" inputmode="numeric" id="gbInputPotLainnya" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiBulananTotal)">
             </div>
           </div>
 
@@ -3773,22 +3776,25 @@
             </div>
           </div>
 
-          <div class="form-section-title" style="margin-top: 16px;">
-            <i class="ri-calculator-line" style="color: #10b981;"></i> Perhitungan Upah Harian &amp; Lembur
+          <div class="form-section-title" style="margin-top: 16px; display: flex; justify-content: space-between; align-items: center;">
+            <span><i class="ri-calculator-line" style="color: #10b981;"></i> Perhitungan Upah Harian &amp; Lembur</span>
+            <span style="font-size: 11px; font-weight: 600; color: var(--text-muted); text-transform: none;">
+              Tekan <kbd class="kbd-badge">ENTER</kbd> untuk pindah ke input berikutnya
+            </span>
           </div>
 
           <div class="form-grid-2">
             <div class="form-group">
-              <label class="form-label" for="ghInputUpahHarian">Upah Per Hari (Rp) <span
+              <label class="form-label" for="ghInputUpahHarian">Upah Per Hari (Rp.) <span
                   style="color:var(--danger)">*</span></label>
-              <input type="number" id="ghInputUpahHarian" class="form-control" min="0" step="1000" value="0" required
-                oninput="recalcGajiHarianTotal()">
+              <input type="text" inputmode="numeric" id="ghInputUpahHarian" class="form-control rupiah-input"
+                value="Rp. 0" required onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiHarianTotal)">
             </div>
             <div class="form-group">
               <label class="form-label" for="ghInputJumlahHari">Jumlah Hari Kerja <span
                   style="color:var(--danger)">*</span></label>
               <input type="number" id="ghInputJumlahHari" class="form-control" min="0" step="0.5" value="0" required
-                oninput="recalcGajiHarianTotal()">
+                onfocus="this.select()" oninput="recalcGajiHarianTotal()">
             </div>
           </div>
 
@@ -3796,25 +3802,25 @@
             <div class="form-group">
               <label class="form-label" for="ghInputJamLembur">Total Jam Lembur</label>
               <input type="number" id="ghInputJamLembur" class="form-control" min="0" step="0.5" value="0"
-                oninput="recalcGajiHarianTotal()">
+                onfocus="this.select()" oninput="recalcGajiHarianTotal()">
             </div>
             <div class="form-group">
-              <label class="form-label" for="ghInputTarifLembur">Tarif Lembur / Jam (Rp)</label>
-              <input type="number" id="ghInputTarifLembur" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiHarianTotal()">
+              <label class="form-label" for="ghInputTarifLembur">Tarif Lembur / Jam (Rp.)</label>
+              <input type="text" inputmode="numeric" id="ghInputTarifLembur" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiHarianTotal)">
             </div>
           </div>
 
           <div class="form-grid-2">
             <div class="form-group">
-              <label class="form-label" for="ghInputUangMakan">Uang Makan / Tunjangan (Rp)</label>
-              <input type="number" id="ghInputUangMakan" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiHarianTotal()">
+              <label class="form-label" for="ghInputUangMakan">Uang Makan / Tunjangan (Rp.)</label>
+              <input type="text" inputmode="numeric" id="ghInputUangMakan" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiHarianTotal)">
             </div>
             <div class="form-group">
-              <label class="form-label" for="ghInputPotongan">Potongan / Kasbon (Rp)</label>
-              <input type="number" id="ghInputPotongan" class="form-control" min="0" step="1000" value="0"
-                oninput="recalcGajiHarianTotal()">
+              <label class="form-label" for="ghInputPotongan">Potongan / Kasbon (Rp.)</label>
+              <input type="text" inputmode="numeric" id="ghInputPotongan" class="form-control rupiah-input"
+                value="Rp. 0" onfocus="this.select()" oninput="handleRupiahInput(this, recalcGajiHarianTotal)">
             </div>
           </div>
 
@@ -6052,7 +6058,58 @@
     function formatRupiah(num) {
       const val = Math.round(Number(num) || 0);
       const sign = val < 0 ? '-' : '';
-      return sign + 'Rp ' + Math.abs(val).toLocaleString('id-ID');
+      return sign + 'Rp. ' + Math.abs(val).toLocaleString('id-ID');
+    }
+
+    function formatRupiahInputVal(num) {
+      const val = Math.max(0, Math.round(Number(num) || 0));
+      return 'Rp. ' + val.toLocaleString('id-ID');
+    }
+
+    function parseRupiahInput(val) {
+      const digits = String(val === null || val === undefined ? '' : val).replace(/[^\d]/g, '');
+      return digits ? (parseInt(digits, 10) || 0) : 0;
+    }
+
+    function handleRupiahInput(el, callback) {
+      if (!el) return;
+      const num = parseRupiahInput(el.value);
+      el.value = formatRupiahInputVal(num);
+      if (typeof callback === 'function') callback();
+    }
+
+    function setupEnterNextInputs(formId) {
+      const form = document.getElementById(formId);
+      if (!form || form.dataset.enterNavBound === '1') return;
+      form.dataset.enterNavBound = '1';
+
+      form.addEventListener('keydown', function (e) {
+        if (e.key !== 'Enter') return;
+        const target = e.target;
+        if (!target) return;
+        const tag = target.tagName.toUpperCase();
+        if (tag !== 'INPUT' && tag !== 'SELECT') return;
+        if (target.type === 'submit' || target.type === 'button') return;
+
+        e.preventDefault();
+        const fields = Array.prototype.slice.call(
+          form.querySelectorAll('input:not([type="hidden"]):not([readonly]):not(:disabled), select:not(:disabled)')
+        ).filter(function (el) {
+          return el.offsetParent !== null;
+        });
+
+        const idx = fields.indexOf(target);
+        if (idx >= 0 && idx < fields.length - 1) {
+          const nextEl = fields[idx + 1];
+          nextEl.focus();
+          if (typeof nextEl.select === 'function' && nextEl.tagName.toUpperCase() === 'INPUT') {
+            nextEl.select();
+          }
+        } else {
+          const submitBtn = form.querySelector('button[type="submit"]');
+          if (submitBtn) submitBtn.focus();
+        }
+      });
     }
 
     function formatPeriodeLabel(ym) {
@@ -6421,20 +6478,20 @@
     }
 
     function recalcGajiBulananTotal() {
-      const pokok = Number(document.getElementById('gbInputPokok').value) || 0;
-      const proyek = Number(document.getElementById('gbInputTunjProyek').value) || 0;
-      const trans = Number(document.getElementById('gbInputTunjTransport').value) || 0;
-      const pensiun = Number(document.getElementById('gbInputTunjPensiun').value) || 0;
-      const makan = Number(document.getElementById('gbInputUangMakan').value) || 0;
-      const lembur = Number(document.getElementById('gbInputLembur').value) || 0;
-      const insentif = Number(document.getElementById('gbInputInsentiveProyek').value) || 0;
+      const pokok = parseRupiahInput(document.getElementById('gbInputPokok').value);
+      const proyek = parseRupiahInput(document.getElementById('gbInputTunjProyek').value);
+      const trans = parseRupiahInput(document.getElementById('gbInputTunjTransport').value);
+      const pensiun = parseRupiahInput(document.getElementById('gbInputTunjPensiun').value);
+      const makan = parseRupiahInput(document.getElementById('gbInputUangMakan').value);
+      const lembur = parseRupiahInput(document.getElementById('gbInputLembur').value);
+      const insentif = parseRupiahInput(document.getElementById('gbInputInsentiveProyek').value);
 
-      const koperasi = Number(document.getElementById('gbInputPotKoperasi').value) || 0;
-      const sumbangan = Number(document.getElementById('gbInputPotSumbangan').value) || 0;
-      const bpjsTk = Number(document.getElementById('gbInputPotBpjsTk').value) || 0;
-      const bpjsKes = Number(document.getElementById('gbInputPotBpjsKes').value) || 0;
-      const bon = Number(document.getElementById('gbInputPotBon').value) || 0;
-      const lainnya = Number(document.getElementById('gbInputPotLainnya').value) || 0;
+      const koperasi = parseRupiahInput(document.getElementById('gbInputPotKoperasi').value);
+      const sumbangan = parseRupiahInput(document.getElementById('gbInputPotSumbangan').value);
+      const bpjsTk = parseRupiahInput(document.getElementById('gbInputPotBpjsTk').value);
+      const bpjsKes = parseRupiahInput(document.getElementById('gbInputPotBpjsKes').value);
+      const bon = parseRupiahInput(document.getElementById('gbInputPotBon').value);
+      const lainnya = parseRupiahInput(document.getElementById('gbInputPotLainnya').value);
 
       const totalKotor = pokok + proyek + trans + pensiun + makan + lembur + insentif;
       const totalPot = koperasi + sumbangan + bpjsTk + bpjsKes + bon + lainnya;
@@ -6472,26 +6529,31 @@
       if (existing) {
         document.getElementById('modalGajiBulananTitle').textContent = 'Edit Gaji Master — ' + namaVal;
         if (submitBtn) submitBtn.innerHTML = '<i class="ri-save-3-line"></i> Simpan Perubahan Gaji';
-        document.getElementById('gbInputPokok').value = existing.gajiPokok || 0;
-        document.getElementById('gbInputTunjProyek').value = existing.tunjProyek || 0;
-        document.getElementById('gbInputTunjTransport').value = existing.tunjTransport || 0;
-        document.getElementById('gbInputTunjPensiun').value = existing.tunjPensiun || 0;
-        document.getElementById('gbInputUangMakan').value = existing.uangMakan || 0;
-        document.getElementById('gbInputLembur').value = existing.lembur || 0;
-        document.getElementById('gbInputInsentiveProyek').value = existing.insentiveProyek || 0;
-        document.getElementById('gbInputPotKoperasi').value = existing.potKoperasi || 0;
-        document.getElementById('gbInputPotSumbangan').value = existing.potSumbangan || 0;
-        document.getElementById('gbInputPotBpjsTk').value = existing.potBpjsTk || 0;
-        document.getElementById('gbInputPotBpjsKes').value = existing.potBpjsKes || 0;
-        document.getElementById('gbInputPotBon').value = existing.potBon || 0;
-        document.getElementById('gbInputPotLainnya').value = existing.potLainnya || 0;
       } else {
         document.getElementById('modalGajiBulananTitle').textContent = 'Input Gaji Master — ' + namaVal;
         if (submitBtn) submitBtn.innerHTML = '<i class="ri-save-3-line"></i> Simpan Data Gaji';
       }
 
+      document.getElementById('gbInputPokok').value = formatRupiahInputVal(existing ? existing.gajiPokok : 0);
+      document.getElementById('gbInputTunjProyek').value = formatRupiahInputVal(existing ? existing.tunjProyek : 0);
+      document.getElementById('gbInputTunjTransport').value = formatRupiahInputVal(existing ? existing.tunjTransport : 0);
+      document.getElementById('gbInputTunjPensiun').value = formatRupiahInputVal(existing ? existing.tunjPensiun : 0);
+      document.getElementById('gbInputUangMakan').value = formatRupiahInputVal(existing ? existing.uangMakan : 0);
+      document.getElementById('gbInputLembur').value = formatRupiahInputVal(existing ? existing.lembur : 0);
+      document.getElementById('gbInputInsentiveProyek').value = formatRupiahInputVal(existing ? existing.insentiveProyek : 0);
+      document.getElementById('gbInputPotKoperasi').value = formatRupiahInputVal(existing ? existing.potKoperasi : 0);
+      document.getElementById('gbInputPotSumbangan').value = formatRupiahInputVal(existing ? existing.potSumbangan : 0);
+      document.getElementById('gbInputPotBpjsTk').value = formatRupiahInputVal(existing ? existing.potBpjsTk : 0);
+      document.getElementById('gbInputPotBpjsKes').value = formatRupiahInputVal(existing ? existing.potBpjsKes : 0);
+      document.getElementById('gbInputPotBon').value = formatRupiahInputVal(existing ? existing.potBon : 0);
+      document.getElementById('gbInputPotLainnya').value = formatRupiahInputVal(existing ? existing.potLainnya : 0);
+
       recalcGajiBulananTotal();
       document.getElementById('modalGajiBulanan').classList.add('active');
+      setTimeout(function () {
+        const firstInput = document.getElementById('gbInputPokok');
+        if (firstInput) { firstInput.focus(); firstInput.select(); }
+      }, 60);
     }
 
     function closeModalGajiBulanan() {
@@ -6509,19 +6571,19 @@
         originalNik: document.getElementById('gbInputOriginalNik').value.trim(),
         nik: document.getElementById('gbInputNik').value.trim(),
         nama: document.getElementById('gbInputNama').value.trim(),
-        gajiPokok: Number(document.getElementById('gbInputPokok').value) || 0,
-        tunjProyek: Number(document.getElementById('gbInputTunjProyek').value) || 0,
-        tunjTransport: Number(document.getElementById('gbInputTunjTransport').value) || 0,
-        tunjPensiun: Number(document.getElementById('gbInputTunjPensiun').value) || 0,
-        uangMakan: Number(document.getElementById('gbInputUangMakan').value) || 0,
-        lembur: Number(document.getElementById('gbInputLembur').value) || 0,
-        insentiveProyek: Number(document.getElementById('gbInputInsentiveProyek').value) || 0,
-        potKoperasi: Number(document.getElementById('gbInputPotKoperasi').value) || 0,
-        potSumbangan: Number(document.getElementById('gbInputPotSumbangan').value) || 0,
-        potBpjsTk: Number(document.getElementById('gbInputPotBpjsTk').value) || 0,
-        potBpjsKes: Number(document.getElementById('gbInputPotBpjsKes').value) || 0,
-        potBon: Number(document.getElementById('gbInputPotBon').value) || 0,
-        potLainnya: Number(document.getElementById('gbInputPotLainnya').value) || 0
+        gajiPokok: parseRupiahInput(document.getElementById('gbInputPokok').value),
+        tunjProyek: parseRupiahInput(document.getElementById('gbInputTunjProyek').value),
+        tunjTransport: parseRupiahInput(document.getElementById('gbInputTunjTransport').value),
+        tunjPensiun: parseRupiahInput(document.getElementById('gbInputTunjPensiun').value),
+        uangMakan: parseRupiahInput(document.getElementById('gbInputUangMakan').value),
+        lembur: parseRupiahInput(document.getElementById('gbInputLembur').value),
+        insentiveProyek: parseRupiahInput(document.getElementById('gbInputInsentiveProyek').value),
+        potKoperasi: parseRupiahInput(document.getElementById('gbInputPotKoperasi').value),
+        potSumbangan: parseRupiahInput(document.getElementById('gbInputPotSumbangan').value),
+        potBpjsTk: parseRupiahInput(document.getElementById('gbInputPotBpjsTk').value),
+        potBpjsKes: parseRupiahInput(document.getElementById('gbInputPotBpjsKes').value),
+        potBon: parseRupiahInput(document.getElementById('gbInputPotBon').value),
+        potLainnya: parseRupiahInput(document.getElementById('gbInputPotLainnya').value)
       };
 
       showLoading('Menyimpan data gaji bulanan ke Sheet GJKaryBulanan...');
@@ -6704,12 +6766,12 @@
     }
 
     function recalcGajiHarianTotal() {
-      const upah = Number(document.getElementById('ghInputUpahHarian').value) || 0;
+      const upah = parseRupiahInput(document.getElementById('ghInputUpahHarian').value);
       const hari = Number(document.getElementById('ghInputJumlahHari').value) || 0;
       const jamLbr = Number(document.getElementById('ghInputJamLembur').value) || 0;
-      const tarifLbr = Number(document.getElementById('ghInputTarifLembur').value) || 0;
-      const makan = Number(document.getElementById('ghInputUangMakan').value) || 0;
-      const pot = Number(document.getElementById('ghInputPotongan').value) || 0;
+      const tarifLbr = parseRupiahInput(document.getElementById('ghInputTarifLembur').value);
+      const makan = parseRupiahInput(document.getElementById('ghInputUangMakan').value);
+      const pot = parseRupiahInput(document.getElementById('ghInputPotongan').value);
 
       const subUpah = Math.round(upah * hari);
       const subLbr = Math.round(jamLbr * tarifLbr);
@@ -6739,12 +6801,12 @@
         document.getElementById('ghInputNik').value = existing.nik || '';
         document.getElementById('ghInputNama').value = existing.nama || '';
         document.getElementById('ghInputBagian').value = existing.bagian || '';
-        document.getElementById('ghInputUpahHarian').value = existing.upahHarian || 0;
+        document.getElementById('ghInputUpahHarian').value = formatRupiahInputVal(existing.upahHarian);
         document.getElementById('ghInputJumlahHari').value = existing.jumlahHari || 0;
         document.getElementById('ghInputJamLembur').value = existing.jamLembur || 0;
-        document.getElementById('ghInputTarifLembur').value = existing.tarifLembur || 0;
-        document.getElementById('ghInputUangMakan').value = existing.uangMakan || 0;
-        document.getElementById('ghInputPotongan').value = existing.potongan || 0;
+        document.getElementById('ghInputTarifLembur').value = formatRupiahInputVal(existing.tarifLembur);
+        document.getElementById('ghInputUangMakan').value = formatRupiahInputVal(existing.uangMakan);
+        document.getElementById('ghInputPotongan').value = formatRupiahInputVal(existing.potongan);
         document.getElementById('ghInputStatusBayar').value = existing.statusBayar || 'BELUM DIBAYAR';
         document.getElementById('ghInputTglBayar').value = existing.tglBayar || '';
         document.getElementById('ghInputCatatan').value = existing.catatan || '';
@@ -6752,6 +6814,10 @@
         document.getElementById('modalGajiHarianTitle').textContent = 'Input Gaji Karyawan Harian';
         document.getElementById('ghInputIdGaji').value = '';
         document.getElementById('ghInputPeriode').value = document.getElementById('ghFilterPeriode').value || getCurrentMonthYM();
+        document.getElementById('ghInputUpahHarian').value = formatRupiahInputVal(0);
+        document.getElementById('ghInputTarifLembur').value = formatRupiahInputVal(0);
+        document.getElementById('ghInputUangMakan').value = formatRupiahInputVal(0);
+        document.getElementById('ghInputPotongan').value = formatRupiahInputVal(0);
         document.getElementById('ghInputStatusBayar').value = 'BELUM DIBAYAR';
       }
 
@@ -6777,12 +6843,12 @@
         nik: document.getElementById('ghInputNik').value.trim() || document.getElementById('ghSelectKaryawan').value.trim(),
         nama: document.getElementById('ghInputNama').value.trim(),
         bagian: document.getElementById('ghInputBagian').value.trim(),
-        upahHarian: Number(document.getElementById('ghInputUpahHarian').value) || 0,
+        upahHarian: parseRupiahInput(document.getElementById('ghInputUpahHarian').value),
         jumlahHari: Number(document.getElementById('ghInputJumlahHari').value) || 0,
         jamLembur: Number(document.getElementById('ghInputJamLembur').value) || 0,
-        tarifLembur: Number(document.getElementById('ghInputTarifLembur').value) || 0,
-        uangMakan: Number(document.getElementById('ghInputUangMakan').value) || 0,
-        potongan: Number(document.getElementById('ghInputPotongan').value) || 0,
+        tarifLembur: parseRupiahInput(document.getElementById('ghInputTarifLembur').value),
+        uangMakan: parseRupiahInput(document.getElementById('ghInputUangMakan').value),
+        potongan: parseRupiahInput(document.getElementById('ghInputPotongan').value),
         statusBayar: document.getElementById('ghInputStatusBayar').value,
         tglBayar: document.getElementById('ghInputTglBayar').value,
         catatan: document.getElementById('ghInputCatatan').value.trim()
@@ -7139,6 +7205,8 @@
       applyCompanyBrandingUI();
       setupPhotoDropzone();
       setupKeyboardShortcuts();
+      setupEnterNextInputs('formGajiBulanan');
+      setupEnterNextInputs('formGajiHarian');
       updateLiveClock();
       setInterval(updateLiveClock, 1000);
       refreshAllData(false);
